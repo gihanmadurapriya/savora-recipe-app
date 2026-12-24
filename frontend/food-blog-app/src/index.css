@@ -463,3 +463,160 @@ a {
         padding: 25px 20px;
     }
 }
+
+/* =========================
+   Recipe Cards Container
+========================= */
+
+.card-conteainer {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    padding: 40px 0;
+}
+
+/* =========================
+   Individual Recipe Card
+========================= */
+
+.card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Recipe Image */
+
+.card > img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+/* =========================
+   Card Body
+========================= */
+
+.card-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Recipe Title */
+
+.card-body .title {
+    font-size: 19px;
+    font-weight: 700;
+    color: #202c26;
+    line-height: 1.4;
+}
+
+/* Icons */
+
+.card-body .icon {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #16a36a;
+    font-size: 19px;
+}
+
+.card-body .icon svg {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card-body .icon svg:hover {
+    color: #e63946;
+    transform: scale(1.15);
+}
+
+.card-body .timer {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #777;
+}
+
+/* Description */
+
+.card-body .description {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.7;
+}
+
+/* Ingredients */
+
+.card-body .ingredients {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.7;
+}
+
+/* Instructions */
+
+.card-body .instructions {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.7;
+}
+
+/* Time */
+
+.card-body .time {
+    font-size: 13px;
+    font-weight: 600;
+    color: #16a36a;
+    background-color: #e9f9f1;
+    padding: 7px 12px;
+    border-radius: 5px;
+    width: fit-content;
+}
+
+/* Cover Image */
+
+.card-body .coverImage {
+    font-size: 12px;
+    color: #999;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+
+    .card-conteainer {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+    }
+
+    .card-body {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .card-conteainer {
+        grid-template-columns: 1fr;
+        padding: 20px 0;
+    }
+
+    .card > img {
+        height: 210px;
+    }
+}
