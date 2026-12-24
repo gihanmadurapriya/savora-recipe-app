@@ -26,9 +26,9 @@ export default function Navbar() {
                 <h2>Food Blog</h2>
                 <ul>
                     <li><NavLink to="/">Home</NavLink></li>
-                    <li><NavLink onClick={()=>isLogin && setIsOpen(true)} to={!isLogin ? "/myRecipe" : "/"}>My Recipe</NavLink></li>
-                    <li><NavLink onClick={()=>isLogin && setIsOpen(true)} to={!isLogin ? "/favRecipe" : "/"}>Favorites</NavLink></li>
-                    <li onClick={checkLogin}><p className="login">{(isLogin) ? "Login" : "Logout"}</p></li>
+                    <li><NavLink onClick={()=>!isLogin && setIsOpen(true)} to={isLogin ? "/myRecipe" : "/"}>My Recipe</NavLink></li>
+                    <li><NavLink onClick={()=>!isLogin && setIsOpen(true)} to={isLogin ? "/favRecipe" : "/"}>Favorites</NavLink></li>
+                    <li onClick={checkLogin}><p className="login">{(!isLogin) ? "Login" : "Logout"}</p></li>
                 </ul>
             </header>
           {  (isOpen) && <Modal onClose={() => setIsOpen(false)}><InputForm setIsOpen={()=>setIsOpen(false)}/></Modal>}

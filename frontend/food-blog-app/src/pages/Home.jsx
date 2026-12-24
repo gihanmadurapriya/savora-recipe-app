@@ -2,9 +2,12 @@ import React from 'react'
 import noodles from '../assets/noodles.png'
 import "../../src/index.css"
 import RecipeItems from '../components/RecipeItems'
+import { useNavigate } from 'react-router-dom'
 
 
 export default function Home() {   
+
+    const navigate = useNavigate();
     return (
         <>
    
@@ -12,7 +15,7 @@ export default function Home() {
                 <div className="left">
                     <h1>Food Recipe</h1>
                     <h5>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters</h5>
-                    <button>Share Your Recipe</button>
+                    <button onClick={()=> navigate("/addRecipe")}>Share Your Recipe</button>
                 </div>
                 <div className="right">
                     <img src={noodles} alt="Noodles" width="320px" height="300px" />

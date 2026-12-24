@@ -12,7 +12,7 @@ const recipeSchema = mongoose.Schema({
     },
 
     ingredients: {
-        type: String,
+        type: Array,
         required: true
 
     },
@@ -33,7 +33,7 @@ const recipeSchema = mongoose.Schema({
 
     coverImage: {
         type: String,
-        required: true
+        //required: true
 
     },
 
