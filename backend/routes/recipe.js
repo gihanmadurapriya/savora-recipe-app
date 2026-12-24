@@ -8,4 +8,4 @@ router.post("/", addRecipe)
 router.put("/:id", editRecipe)
 router.delete("/:id", deleteRecipe)
 
-module.exports = router
+module.exports = router;
